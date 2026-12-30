@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="lavCotton" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E4DCF6"/>
+      <stop offset="48%" stop-color="#D5C8EE"/>
+      <stop offset="100%" stop-color="#B9A7DC"/>
+    </linearGradient>
+    <linearGradient id="teeFold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#55457A" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#55457A" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <!-- Heavyweight Architectural Crew-Neck Tee -->
+  <path d="M234 118 Q300 154 366 118 L478 176 L516 346 L422 368 L404 282 L412 664 Q300 680 188 664 L196 282 L178 368 L84 346 L122 176 Z" fill="url(#lavCotton)"/>
+  <path d="M234 118 Q300 154 366 118 L478 176 L516 346 L422 368 L404 282 L412 664 Q300 680 188 664 L196 282 L178 368 L84 346 L122 176 Z" fill="url(#teeFold)"/>
+  <!-- Ribbed Crew Neckline -->
+  <path d="M230 116 Q300 166 370 116" fill="none" stroke="#B6A4DA" stroke-width="14" stroke-linecap="round"/>
+  <path d="M240 120 Q300 150 360 120" fill="#A695CA" opacity="0.45"/>
+  <!-- Soft Drape Lines & Hem Stitch -->
+  <path d="M214 310 Q232 470 218 656" fill="none" stroke="#7663A0" stroke-opacity="0.16" stroke-width="5"/>
+  <path d="M386 310 Q368 470 382 656" fill="none" stroke="#7663A0" stroke-opacity="0.16" stroke-width="5"/>
+  <path d="M190 648 Q300 662 410 648" fill="none" stroke="#9B89C0" stroke-width="1.5" stroke-dasharray="4 3"/>
+</svg>

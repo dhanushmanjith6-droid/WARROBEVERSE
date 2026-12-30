@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="champagneSatin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EDE0"/>
+      <stop offset="40%" stop-color="#E5D4BE"/>
+      <stop offset="75%" stop-color="#D4BEA4"/>
+      <stop offset="100%" stop-color="#EFE4D4"/>
+    </linearGradient>
+    <linearGradient id="pleatShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A725A" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8A725A" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <!-- Structured Waistband -->
+  <path d="M192 88 Q300 100 408 88 L412 128 Q300 140 188 128 Z" fill="#D5C0A6"/>
+  <!-- Knife-Pleated A-Line Midi Skirt Body -->
+  <path d="M188 128 Q300 140 412 128 L510 704 Q300 742 90 704 Z" fill="url(#champagneSatin)"/>
+  <!-- Knife Pleat Shading Ribs -->
+  <path d="M210 130 L132 710 L176 716 L236 132 Z" fill="url(#pleatShade)"/>
+  <path d="M254 134 L218 722 L264 726 L282 135 Z" fill="url(#pleatShade)"/>
+  <path d="M300 136 L300 728 L346 726 L326 135 Z" fill="url(#pleatShade)"/>
+  <path d="M348 134 L388 722 L434 716 L374 132 Z" fill="url(#pleatShade)"/>
+  <path d="M390 130 L468 710 L506 704 L410 128 Z" fill="url(#pleatShade)"/>
+  <!-- Waist Trim Line -->
+  <path d="M188 128 Q300 140 412 128" fill="none" stroke="#B6997E" stroke-width="2"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="sareeSilk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B2A3D"/>
+      <stop offset="45%" stop-color="#3F1C2B"/>
+      <stop offset="78%" stop-color="#29121C"/>
+      <stop offset="100%" stop-color="#4A2133"/>
+    </linearGradient>
+    <linearGradient id="zariGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0CBB8"/>
+      <stop offset="40%" stop-color="#C89680"/>
+      <stop offset="70%" stop-color="#E7BEA9"/>
+      <stop offset="100%" stop-color="#9E6C5A"/>
+    </linearGradient>
+    <linearGradient id="blouseSilk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#331523"/>
+      <stop offset="100%" stop-color="#1E0B14"/>
+    </linearGradient>
+    <linearGradient id="pleatShadow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.36"/>
+    </linearGradient>
+    <pattern id="zariMotif" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M12 2 L16 12 L12 22 L8 12 Z" fill="none" stroke="#E8C2AE" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="12" cy="12" r="2" fill="#E8C2AE" fill-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <!-- Fitted Silk Blouse (shoulders & upper bodice) -->
+  <path d="M210 92 Q255 118 300 118 Q345 118 390 92 L442 130 L422 228 L392 220 L388 265 L212 265 L208 220 L178 228 L158 130 Z" fill="url(#blouseSilk)"/>
+  <!-- Blouse Zari Sleeve Borders -->
+  <path d="M158 130 L178 228 L194 224 L175 136 Z" fill="url(#zariGold)" opacity="0.85"/>
+  <path d="M442 130 L422 228 L406 224 L425 136 Z" fill="url(#zariGold)" opacity="0.85"/>
+  <!-- Main Saree Lower Drape Skirt -->
+  <path d="M206 276 Q300 292 394 276 L448 756 Q300 778 152 756 Z" fill="url(#sareeSilk)"/>
+  <path d="M206 276 Q300 292 394 276 L448 756 Q300 778 152 756 Z" fill="url(#zariMotif)"/>
+  <!-- Center Fan Pleats -->
+  <path d="M254 282 L222 762 L262 766 L284 285 Z" fill="url(#pleatShadow)"/>
+  <path d="M284 285 L262 766 L304 768 L312 285 Z" fill="url(#pleatShadow)"/>
+  <path d="M312 285 L304 768 L348 766 L342 283 Z" fill="url(#pleatShadow)"/>
+  <path d="M342 283 L348 766 L388 760 L370 280 Z" fill="url(#pleatShadow)"/>
+  <!-- Rich Zari Hem Border -->
+  <path d="M156 710 Q300 732 444 710 L448 756 Q300 778 152 756 Z" fill="url(#zariGold)"/>
+  <path d="M159 722 Q300 744 441 722" fill="none" stroke="#3D1828" stroke-width="4" stroke-dasharray="10 6"/>
+  <!-- Diagonal Banarasi Pallu across Torso from Right Hip to Left Shoulder -->
+  <path d="M210 92 L264 114 L408 318 L394 358 L208 286 L186 248 L195 142 Z" fill="url(#sareeSilk)"/>
+  <path d="M210 92 L264 114 L408 318 L394 358 L208 286 L186 248 L195 142 Z" fill="url(#zariMotif)"/>
+  <!-- Pallu Gold Zari Edging -->
+  <path d="M244 106 L264 114 L408 318 L395 330 Z" fill="url(#zariGold)"/>
+  <path d="M206 96 L220 102 L192 276 L178 262 Z" fill="url(#zariGold)"/>
+  <!-- Trailing Shoulder Pallu Fold -->
+  <path d="M196 104 L234 114 L196 420 L146 392 Z" fill="url(#sareeSilk)" opacity="0.96"/>
+  <path d="M146 392 L196 420 L204 378 L156 352 Z" fill="url(#zariGold)"/>
+  <!-- Waistband Tuck Highlight -->
+  <path d="M206 276 Q300 296 394 276" fill="none" stroke="#EBC4B0" stroke-width="3" opacity="0.7"/>
+</svg>

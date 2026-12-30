@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="woolObsidian" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E0E10"/>
+      <stop offset="24%" stop-color="#222228"/>
+      <stop offset="50%" stop-color="#121216"/>
+      <stop offset="76%" stop-color="#25252C"/>
+      <stop offset="100%" stop-color="#0C0C0E"/>
+    </linearGradient>
+  </defs>
+  <!-- High-Waisted Pleated Wide-Leg Trousers -->
+  <path d="M176 58 L424 58 L452 250 L446 760 L320 760 L300 302 L280 760 L154 760 L148 250 Z" fill="url(#woolObsidian)"/>
+  <!-- Tailored Extended Tab Waistband -->
+  <path d="M176 58 L424 58 L426 104 L174 104 Z" fill="#18181D"/>
+  <path d="M272 68 L334 68 L334 94 L272 94 Z" fill="#23232A" stroke="#3C3C45" stroke-width="1"/>
+  <circle cx="322" cy="81" r="4.5" fill="#C89B8B"/>
+  <!-- Sharp Vertical Front Tailored Pleats & Crease Lines -->
+  <path d="M230 104 L214 756" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+  <path d="M235 104 L220 756" stroke="#000000" stroke-opacity="0.55" stroke-width="3"/>
+  <path d="M370 104 L386 756" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+  <path d="M365 104 L380 756" stroke="#000000" stroke-opacity="0.55" stroke-width="3"/>
+  <!-- Second Subtle Side Pleat -->
+  <path d="M258 104 L250 280" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="2"/>
+  <path d="M342 104 L350 280" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="2"/>
+  <!-- Slanted Side Pocket Lines -->
+  <path d="M180 124 L204 220" stroke="#3A3A44" stroke-width="1.5"/>
+  <path d="M420 124 L396 220" stroke="#3A3A44" stroke-width="1.5"/>
+</svg>

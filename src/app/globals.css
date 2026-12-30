@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+:root {
+  --font-serif: "Cormorant Garamond", "Didot", "Bodoni MT", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --wv-black: #0b0a0c;
+  --wv-obsidian: #151418;
+  --wv-white: #faf8f5;
+  --wv-porcelain: #ffffff;
+  --wv-beige: #eae2d6;
+  --wv-beige-soft: #f4efe8;
+  --wv-lavender: #d8cef0;
+  --wv-lavender-deep: #9c88cc;
+  --wv-rosegold: #c89b8b;
+  --wv-rosegold-bright: #dfb6a7;
+  --wv-ink: #17151a;
+  --wv-muted: #65606c;
+  --wv-border: rgba(23, 21, 26, 0.1);
+}
+
+@theme inline {
+  --font-serif: "Cormorant Garamond", "Didot", "Bodoni MT", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-obsidian: #0b0a0c;
+  --color-porcelain: #faf8f5;
+  --color-beige: #eae2d6;
+  --color-beige-soft: #f4efe8;
+  --color-lavender: #d8cef0;
+  --color-rosegold: #c89b8b;
+}
+
+html {
+  scrollbar-gutter: stable;
+  scroll-behavior: smooth;
+  background-color: var(--wv-white);
+  color: var(--wv-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--wv-white);
+  color: var(--wv-ink);
+  min-block-size: 100dvh;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Luxury typography utility */
+.font-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.015em;
+}
+
+/* Accessible visually hidden helper (Modern Web Guidance canonical pattern) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background: var(--wv-black);
+  color: var(--wv-white);
+  border: 2px solid var(--wv-rosegold);
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* High-contrast accessible focus ring */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2.5px solid var(--wv-rosegold);
+  outline-offset: 2px;
+}
+
+/* Native <dialog> scroll containment without mutating body overflow */
+dialog.wv-dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  max-inline-size: min(94dvw, 56rem);
+  max-block-size: 90dvh;
+  border: 1px solid rgba(200, 155, 139, 0.35);
+  border-radius: 1.5rem;
+  background: var(--wv-white);
+  color: var(--wv-ink);
+  padding: 0;
+  box-shadow: 0 32px 80px rgba(11, 10, 12, 0.32);
+}
+
+dialog.wv-dialog::backdrop {
+  background: rgba(11, 10, 12, 0.68);
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Non-intrusive form validation feedback after interaction */
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border-color: #b91c1c;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  font-size: max(1rem, 1em);
+}
+
+/* Container query utility for responsive product / wardrobe cards */
+.wv-card-container {
+  container-type: inline-size;
+}
+
+/* Subtle luxury metallic gradient */
+.bg-rosegold-gradient {
+  background: linear-gradient(135deg, #c89b8b 0%, #e0bcae 50%, #b58373 100%);
+}
+
+.bg-atelier-mesh {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(216, 206, 240, 0.36), transparent 44%),
+    radial-gradient(circle at 86% 14%, rgba(200, 155, 139, 0.24), transparent 40%),
+    radial-gradient(circle at 50% 90%, rgba(234, 226, 214, 0.65), transparent 55%),
+    #faf8f5;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

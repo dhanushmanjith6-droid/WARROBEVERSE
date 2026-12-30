@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="velvetMidnight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1E26"/>
+      <stop offset="32%" stop-color="#111116"/>
+      <stop offset="65%" stop-color="#22202B"/>
+      <stop offset="100%" stop-color="#0B0B0F"/>
+    </linearGradient>
+    <linearGradient id="roseMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2D0BE"/>
+      <stop offset="50%" stop-color="#C89682"/>
+      <stop offset="100%" stop-color="#8B5E4E"/>
+    </linearGradient>
+  </defs>
+  <!-- Structured Bandhgala / Royal Sherwani Silhouette -->
+  <path d="M242 92 L358 92 L456 146 L502 528 L442 540 L414 274 L424 686 Q360 704 302 686 Q240 704 176 686 L186 274 L158 540 L98 528 L144 146 Z" fill="url(#velvetMidnight)"/>
+  <!-- Mandarin Collar with Subtle Rose-Gold Embroidery -->
+  <path d="M246 82 Q300 100 354 82 L364 134 Q300 152 236 134 Z" fill="#181820" stroke="url(#roseMetal)" stroke-width="2.5"/>
+  <path d="M244 108 Q300 124 356 108" fill="none" stroke="url(#roseMetal)" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.8"/>
+  <!-- Center Placket Seam -->
+  <line x1="300" y1="142" x2="300" y2="686" stroke="#2D2B38" stroke-width="2"/>
+  <!-- Rose-Gold Forged Buttons -->
+  <circle cx="300" cy="184" r="7.5" fill="url(#roseMetal)"/>
+  <circle cx="300" cy="242" r="7.5" fill="url(#roseMetal)"/>
+  <circle cx="300" cy="300" r="7.5" fill="url(#roseMetal)"/>
+  <circle cx="300" cy="358" r="7.5" fill="url(#roseMetal)"/>
+  <circle cx="300" cy="416" r="7.5" fill="url(#roseMetal)"/>
+  <!-- Pocket Square + Welt Pocket -->
+  <path d="M352 236 L402 228 L394 210 L362 216 Z" fill="#EFE7DC" opacity="0.92"/>
+  <path d="M348 238 L406 230" stroke="url(#roseMetal)" stroke-width="2.5"/>
+  <!-- Lower Flap Pockets -->
+  <path d="M198 470 L264 476" stroke="#363442" stroke-width="3"/>
+  <path d="M336 476 L402 470" stroke="#363442" stroke-width="3"/>
+  <!-- Cuff Zari Trim -->
+  <path d="M100 506 L158 518" stroke="url(#roseMetal)" stroke-width="3" opacity="0.85"/>
+  <path d="M500 506 L442 518" stroke="url(#roseMetal)" stroke-width="3" opacity="0.85"/>
+</svg>

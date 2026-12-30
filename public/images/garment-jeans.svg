@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="denimBase" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#192338"/>
+      <stop offset="22%" stop-color="#293A5B"/>
+      <stop offset="48%" stop-color="#1D2942"/>
+      <stop offset="76%" stop-color="#2B3D5F"/>
+      <stop offset="100%" stop-color="#162033"/>
+    </linearGradient>
+    <linearGradient id="denimSheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="35%" stop-color="#8AA5D4" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <!-- Main Straight-Leg Selvedge Jeans Silhouette -->
+  <path d="M174 68 L426 68 L442 230 L422 754 L322 754 L300 326 L278 754 L178 754 L158 230 Z" fill="url(#denimBase)"/>
+  <path d="M174 68 L426 68 L442 230 L422 754 L322 754 L300 326 L278 754 L178 754 L158 230 Z" fill="url(#denimSheen)"/>
+  <!-- Waistband -->
+  <path d="M174 68 L426 68 L428 108 L172 108 Z" fill="#182236" stroke="#C89B8B" stroke-width="1.5" stroke-opacity="0.65"/>
+  <!-- Belt Loops -->
+  <rect x="206" y="68" width="12" height="42" rx="2" fill="#243352"/>
+  <rect x="294" y="68" width="12" height="42" rx="2" fill="#243352"/>
+  <rect x="382" y="68" width="12" height="42" rx="2" fill="#243352"/>
+  <!-- Rose-Copper Top Button & Fly Stitching -->
+  <circle cx="300" cy="88" r="9" fill="#C89B8B" stroke="#7A5246" stroke-width="2"/>
+  <path d="M300 108 L300 242 Q300 262 282 266" fill="none" stroke="#C89B8B" stroke-width="2" stroke-dasharray="5 3" opacity="0.75"/>
+  <!-- Front Pockets + Coin Pocket + Rivets -->
+  <path d="M172 132 Q226 142 246 192" fill="none" stroke="#C89B8B" stroke-width="2" stroke-dasharray="4 3" opacity="0.75"/>
+  <path d="M428 132 Q374 142 354 192" fill="none" stroke="#C89B8B" stroke-width="2" stroke-dasharray="4 3" opacity="0.75"/>
+  <circle cx="244" cy="190" r="3.5" fill="#D4A59A"/>
+  <circle cx="356" cy="190" r="3.5" fill="#D4A59A"/>
+  <!-- Subtle Thigh Whiskering & Knee Crease Shading -->
+  <path d="M214 210 Q252 222 278 214" fill="none" stroke="#6E86B2" stroke-width="2" opacity="0.18"/>
+  <path d="M386 210 Q348 222 322 214" fill="none" stroke="#6E86B2" stroke-width="2" opacity="0.18"/>
+  <!-- Selvedge Outer Seams & Hem -->
+  <path d="M178 734 L278 734" stroke="#C89B8B" stroke-width="2" stroke-dasharray="5 3" opacity="0.7"/>
+  <path d="M322 734 L422 734" stroke="#C89B8B" stroke-width="2" stroke-dasharray="5 3" opacity="0.7"/>
+</svg>
